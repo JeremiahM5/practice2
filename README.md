@@ -1,0 +1,1 @@
+Hello, my name is Jeremiah Moore and this repository outlines how I created a server on Lightsail using terraform code
